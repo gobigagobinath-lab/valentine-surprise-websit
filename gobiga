@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gobiga's Valentine Surprise</title>
+<style>
+    body { font-family: 'Comic Sans MS', cursive; background: #FFE6F0; text-align: center; margin: 0; padding: 0; }
+    .page { display: none; padding: 50px; min-height: 100vh; transition: all 0.5s ease; }
+    .active { display: block; }
+    button { padding: 15px 30px; font-size: 18px; border-radius: 10px; border: none; cursor: pointer; margin: 20px; background-color: #FFB6C1; color: white; }
+    h1 { font-family: 'Sacramento', cursive; font-size: 48px; color: #FF1493; }
+    p { font-size: 22px; color: #333; }
+</style>
+</head>
+<body>
+
+<!-- Page 1 -->
+<div class="page active" id="page1">
+  <h1>Hi Purusha 😘</h1>
+  <p>I have a little confession… Click below to find out 💌</p>
+  <button onclick="nextPage(2)">I have a confession →</button>
+</div>
+
+<!-- Page 2 -->
+<div class="page" id="page2">
+  <h1>Hi, I’m Gobiga 🥰</h1>
+  <p>I first saw you during our very first English lecture, and ever since… yeah, I’ve been quietly eyeing you 👀💭<br>
+  You became so pretty, so handsome, so smart… and honestly? Very husband material 😌💍<br>
+  Somewhere between small talks, random laughs, and me pretending I wasn’t crushing… you became my favorite person.<br>
+  So um… here I am, being honest and a little shy 👉👈<br>
+  Would you maybe, possibly, definitely… be my forever Valentine? ❤️</p>
+  <button onclick="nextPage(3)">Next →</button>
+</div>
+
+<!-- Page 3 -->
+<div class="page" id="page3">
+  <h1>Alright Purusha 😏💖</h1>
+  <p>Do you want to know my secret… or maybe my tiny confession?</p>
+  <button onclick="nextPage(4)">Yes, tell me! 😍</button>
+  <button onclick="nextPage(4)">No way 😳 (Click anyway!)</button>
+</div>
+
+<!-- Page 4 - Open Ended Question 1 -->
+<div class="page" id="page4">
+  <p>Dare to click 💌<br>1. What was the exact moment you realised this wasn’t just “liking” me, but something deeper?</p>
+  <button onclick="nextPage(5)">Next Question →</button>
+</div>
+
+<!-- Page 5 - Open Ended Question 2 -->
+<div class="page" id="page5">
+  <p>Dare to click 💖<br>2. When you think about “us,” what feeling comes to you first—comfort, excitement, safety, peace, or something else?</p>
+  <button onclick="nextPage(6)">Next Question →</button>
+</div>
+
+<!-- Page 6-25 Placeholder for remaining questions and MCQs -->
+<div class="page" id="page6">
+  <p>…(Continue all remaining open-ended questions & MCQs page by page)…</p>
+  <button onclick="nextPage(7)">Next →</button>
+</div>
+
+<!-- Page 26 - Proposal -->
+<div class="page" id="page26">
+  <p>Alright Purusha… I have one last question 😏💖<br>
+  Will you marry me and give me babies someday? 🥰💍</p>
+  <button onclick="nextPage(27)">Yes 😍</button>
+  <button onclick="nextPage(27)">Maybe 😘</button>
+</div>
+
+<!-- Page 27 - Celebration -->
+<div class="page" id="page27">
+  <h1>Yayyyy!! Fazloon is officially married to Gobiga! 🥳💖</h1>
+  <button onclick="nextPage(28)">See our official title →</button>
+</div>
+
+<!-- Page 28 - Final Title -->
+<div class="page" id="page28">
+  <h1>Gobiga F. (Gobiga Fazloon) 💕</h1>
+  <p>Forever & always 😘</p>
+</div>
+
+<script>
+function nextPage(pageNumber) {
+  const pages = document.querySelectorAll('.page');
+  pages.forEach(p => p.classList.remove('active'));
+  document.getElementById('page' + pageNumber).classList.add('active');
+}
+</script>
+
+</body>
+</html>
